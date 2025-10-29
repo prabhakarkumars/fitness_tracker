@@ -105,13 +105,13 @@ export default function App() {
                     <h1>Incident Response Manager</h1>
                     <nav className="app-nav">
                         <button 
-                            className={`nav-button ${activeTab === 'incidents' ? 'active' : ''}`}
+                            className={`nav-button incidents-button ${activeTab === 'incidents' ? 'active' : ''}`}
                             onClick={() => setActiveTab('incidents')}
                         >
                             📋 Incidents
                         </button>
                         <button 
-                            className={`nav-button ${activeTab === 'analytics' ? 'active' : ''}`}
+                            className={`nav-button analytics-button ${activeTab === 'analytics' ? 'active' : ''}`}
                             onClick={() => setActiveTab('analytics')}
                         >
                             📊 Analytics

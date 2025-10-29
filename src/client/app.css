@@ -58,9 +58,30 @@
 }
 
 .nav-button.active {
-    background: #007bff;
     color: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Incidents button - Red when active */
+.incidents-button.active {
+    background: #dc3545;
+    box-shadow: 0 2px 4px rgba(220, 53, 69, 0.3);
+}
+
+.incidents-button:hover:not(.active) {
+    background: #f5c6cb;
+    color: #721c24;
+}
+
+/* Analytics button - Blue when active */
+.analytics-button.active {
+    background: #007bff;
     box-shadow: 0 2px 4px rgba(0, 123, 255, 0.3);
+}
+
+.analytics-button:hover:not(.active) {
+    background: #cce7ff;
+    color: #004085;
 }
 
 .create-button {
